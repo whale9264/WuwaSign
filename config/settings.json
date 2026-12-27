@@ -1,0 +1,12 @@
+{
+  "welfare": true,
+  "bbs_sign": true,
+  "browse": true,
+  "like": true,
+  "share": true,
+  "auto_replenish": false,
+  "auto_start": false,
+  "browse_count": 3,
+  "like_count": 5,
+  "share_count": 1
+}

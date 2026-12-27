@@ -1,0 +1,6 @@
+# 运行/打包环境（Python 3.12，Windows）
+# 安装： pip install -r requirements.txt
+requests>=2.31
+pycryptodome>=3.20        # 极验 AES / RSA 加密
+opencv-python>=4.9        # 滑块缺口识别
+numpy>=1.26
