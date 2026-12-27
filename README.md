@@ -153,3 +153,5 @@ python -m PyInstaller --noconfirm --clean --onefile --windowed ^
 本项目仅供学习交流与个人账号的日常签到使用，与库街区 / 库洛游戏官方无关。请遵守平台用户协议与使用规则；使用本工具产生的一切后果由使用者自行承担。项目不提供绕过验证码、风控或付费的能力。
 
 本项目涉及的名称、商标、图标、界面截图等知识产权归各自权利人所有。**如有侵权，请及时通过 GitHub Issues 联系，我们将在核实后第一时间处理或删除相关内容。**
+
+如在使用中遇到 Bug 或有改进建议，欢迎通过 [GitHub Issues](https://github.com/whale9264/WuwaSign/issues) 提交反馈。
